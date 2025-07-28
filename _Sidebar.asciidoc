@@ -6,7 +6,13 @@
 ====
 
 .Localization
+[%collapsible%open]
+====
+* link:L10n꞉-Request-New-Language[Request New Language]
+====
+
+.Design
 [%collapsible]
 ====
-. link:L10n꞉-Request-New-Language[Request New Language]
+* link:Design꞉-WebDAV-Sync[WebDAV Sync]
 ====
