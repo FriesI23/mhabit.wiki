@@ -1,2 +1,2 @@
-* link:Home.md[Home]
-* link:Donors.md[Donors]
+* link:Home[Home]
+* link:Donors[Donors]
