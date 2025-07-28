@@ -15,6 +15,7 @@
 [%collapsible%open]
 ====
 * link:Dev꞉-Push-To-New-Version[Push to New Version]
+* link:FAQ꞉-For-Developers[FAQ]
 ====
 
 .Design
