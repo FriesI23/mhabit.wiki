@@ -8,7 +8,7 @@
 .Contributing
 [%collapsible%open]
 ====
-* link:L10n꞉-Request-New-Language[Localization: Request New Language]
+* link:L10n꞉-Request-New-Language[L10n: Request New Language]
 ====
 
 .Developer
