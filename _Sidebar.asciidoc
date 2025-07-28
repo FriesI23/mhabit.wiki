@@ -1,5 +1,9 @@
+.Main
+[%collapsible%open]
+====
 * link:Home[Home]
 * link:Donors[Donors]
+====
 
 .Localization
 [%collapsible]
