@@ -5,14 +5,14 @@
 * link:Donors[Donors]
 ====
 
-.Localization
+.Contributing
 [%collapsible%open]
 ====
-* link:L10n꞉-Request-New-Language[Request New Language]
+* link:L10n꞉-Request-New-Language[Localization: Request New Language]
 ====
 
 .Developer
-[%collapsible%open]
+[%collapsible]
 ====
 * link:Dev꞉-Push-To-New-Version[Push to New Version]
 * link:FAQ꞉-For-Developers[FAQ]
