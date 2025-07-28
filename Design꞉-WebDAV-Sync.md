@@ -406,3 +406,9 @@ sequenceDiagram
 <!-- refs -->
 
 [file.webdav_app_sync_models.dart]: ../lib/model/_app_sync_tasks/webdav_app_sync_models.dart
+
+---
+
+1. [2025-07-28] Migrated from: [`FriesI23/mhabit/docs/webdav_sync_design.md`][_migrate]
+
+[_migrate]: https://github.com/FriesI23/mhabit/blob/7be68c5ab549287cafca478bde705b3d491de9e6/docs/webdav_sync_design.md

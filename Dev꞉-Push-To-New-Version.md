@@ -213,3 +213,9 @@ More info see: [Flathub - Maintenance][flathub-wiki-mt].
 [homebrew-autoci]: https://github.com/FriesI23/homebrew-brew-repo/blob/master/.github/workflows/update-table-habit.yml
 [altstore-autoci]: https://github.com/FriesI23/altstore-repo/blob/master/.github/workflows/update.yml
 [scoop-autoci]: https://github.com/FriesI23/scoop-bucket/blob/master/.github/workflows/ci.yml
+
+---
+
+1. [2025-07-28] Migrated from: [`FriesI23/mhabit/docs/push_to_new_version.md`][_migrate]
+
+[_migrate]: https://github.com/FriesI23/mhabit/blob/22b2c1fcdb6250704b861769a891b42432f5e461/docs/push_to_new_version.md

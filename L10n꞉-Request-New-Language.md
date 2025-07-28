@@ -70,3 +70,9 @@ Add your locale in `locales_config.xml` located in `android/app/src/main/res/xml
 <!-- refs -->
 
 [app-languages]: https://developer.android.com/guide/topics/resources/app-languages
+
+---
+
+1. [2025-07-28] Migrated from: [`FriesI23/mhabit/docs/add_new_locale_support.md`][_migrate]
+
+[_migrate]: https://github.com/FriesI23/mhabit/blob/3d77abe340b2595f03ed42a510d160903f603417/docs/add_new_locale_support.md

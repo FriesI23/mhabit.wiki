@@ -18,3 +18,9 @@ These warnings are harmless; you can choose to ignore them or simply use JDK 17 
 brew install openjdk@17
 flutter config --jdk-dir /opt/homebrew/opt/openjdk@17
 ```
+
+---
+
+1. [2025-07-28] Migrated from: [`FriesI23/mhabit/docs/faq.md`][_migrate]
+
+[_migrate]: https://github.com/FriesI23/mhabit/blob/9fbf03a4a16c0794f8fbb26e3fb3068149695f4e/docs/faq.md
