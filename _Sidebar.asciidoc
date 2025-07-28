@@ -11,6 +11,12 @@
 * link:L10n꞉-Request-New-Language[Request New Language]
 ====
 
+.Developer
+[%collapsible%open]
+====
+* link:Dev꞉-Push-To-New-Version[Push to New Version]
+====
+
 .Design
 [%collapsible]
 ====

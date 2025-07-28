@@ -22,22 +22,22 @@
 
 1. Add your locale in `resourceConfigurations` located in `android/app/build.gradle`
 
-    ```gradle
-    defaultConfig {
-        resourceConfigurations += ["en", "zh", <your_language_code>]
-    }
-    ```
+   ```gradle
+   defaultConfig {
+       resourceConfigurations += ["en", "zh", <your_language_code>]
+   }
+   ```
 
 2. Create new folder at `android/app/src/f_generic/res/values-<your_language_code>`
    and create new file `strings.xml` with the following code:
 
-    ```xml
-    <?xml version="1.0" encoding="utf-8"?>
-    <resources>
-        <!-- add translated app name here -->
-        <string name="appName">translated_app_name</string>
-    </resources>
-    ```
+   ```xml
+   <?xml version="1.0" encoding="utf-8"?>
+   <resources>
+       <!-- add translated app name here -->
+       <string name="appName">translated_app_name</string>
+   </resources>
+   ```
 
 ### App language
 
@@ -62,10 +62,10 @@ Add your locale in `locales_config.xml` located in `android/app/src/main/res/xml
 3. select `<flavorName>-InfoPlist.strings` in left panel, expand tree and select `<flavorName>-InfoPlist.strings (XXXXX)`
 4. rename `CFBundleDisplayName` value to translatted string.
 
-    ```swift
-    CFBundleDisplayName = "Table Habit";
-    CFBundleName = "Table Habit"; // Only for macOS
-    ```
+   ```swift
+   CFBundleDisplayName = "Table Habit";
+   CFBundleName = "Table Habit"; // Only for macOS
+   ```
 
 <!-- refs -->
 
