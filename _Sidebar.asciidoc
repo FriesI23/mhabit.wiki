@@ -5,6 +5,12 @@
 * link:Donors[Donors]
 ====
 
+.User
+[%collapsible%open]
+====
+* link:Installation[How to Install]
+====
+
 .Contributing
 [%collapsible%open]
 ====
