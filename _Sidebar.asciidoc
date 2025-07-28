@@ -1,3 +1,8 @@
 * link:Home[Home]
 * link:Donors[Donors]
 
+.Localization
+[%collapsible]
+====
+. link:L10n꞉-Request-New-Language[Request New Language]
+====
