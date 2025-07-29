@@ -9,6 +9,7 @@
 [%collapsible%open]
 ====
 * link:Installation[How to Install]
+* link:Feature꞉WebDAV-Sync[Sync Habits Across Devices (WebDAV)]
 ====
 
 .Contributing
