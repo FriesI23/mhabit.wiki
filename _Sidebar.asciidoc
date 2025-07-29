@@ -20,6 +20,7 @@
 .Developer
 [%collapsible]
 ====
+* link:Dev꞉-Build-From-Source[Build From Source]
 * link:Dev꞉-Push-To-New-Version[Push to New Version]
 * link:FAQ꞉-For-Developers[FAQ]
 ====
