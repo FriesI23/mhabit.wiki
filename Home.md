@@ -12,9 +12,9 @@ Sidebar is now available on the right — explore the listed pages.
 It includes a complete set of growth curves and charts to help you build habits more effectively,
 and keeps your data in sync across devices (currently via WebDAV, with more options coming soon).
 
-- [Installation Guide](./Installation.md)
-- [Building](./Dev꞉-Build-From-Source.md)
-- [Donors](./Donors.md)
+- [Installation Guide](./Installation)
+- [Building](./Dev꞉-Build-From-Source)
+- [Donors](./Donors)
 
 Have some questions or found a BUG? Open a [github issue][github-issues].
 
